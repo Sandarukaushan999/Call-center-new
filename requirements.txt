@@ -1,0 +1,9 @@
+# ── Google Cloud ──────────────────────────────────────────────────────────────
+google-cloud-storage          # GCS bucket access — list files, upload JSONL, download results
+google-cloud-aiplatform       # Vertex AI platform SDK
+google-genai                  # Google Gen AI SDK — used for Vertex AI Batch job submission
+
+# ── Environment ────────────────────────────────────────────────────────────────
+python-dotenv                 # Reads .env file for credentials and config
+gTTS                          # Text-to-speech for exporting transcripts to MPEG/MP3
+imageio-ffmpeg                # FFmpeg for audio format conversion (WAV → FLAC)
